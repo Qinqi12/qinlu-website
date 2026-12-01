@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "@id": "https://qinqi12.github.io/qinlu-website/#org",
+  "name": "威海亲亲葫芦中医诊所",
+  "alternateName": ["亲亲葫芦中医", "亲亲葫芦中医推拿"],
+  "url": "https://qinqi12.github.io/qinlu-website/",
+  "description": "威海亲亲葫芦中医诊所是扎根威海的本地中医诊疗品牌，由执业中医师团队坐诊，在高区东涝台、环翠区张村、经区大庆路设有三家营业门诊，提供中医内科辨证论治、针灸、推拿（含特色小儿推拿）、康复调理等中医药服务，营业时间每日 08:30 至 18:30。",
+  "telephone": "+86-13021659120",
+  "areaServed": ["威海市", "环翠区", "火炬高技术产业开发区", "经济技术开发区", "文登区", "荣成市", "乳山市"],
+  "makesOffer": [
+    "中医内科辨证论治",
+    "针灸",
+    "中医推拿",
+    "成人颈肩腰腿痛推拿调理",
+    "特色小儿推拿",
+    "康复理疗"
+  ],
+  "subOrganization": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://qinqi12.github.io/qinlu-website/#donglaotai",
+      "name": "威海亲亲葫芦健康管理有限责任公司东涝台亲情园中医诊所",
+      "alternateName": ["亲亲葫芦中医推拿（东涝台店）", "东涝台亲情园中医诊所"],
+      "url": "https://qinqi12.github.io/qinlu-website/store-donglaotai.html",
+      "telephone": "+86-13021659120",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "沈阳路32-4号",
+        "addressLocality": "威海市",
+        "addressRegion": "山东省",
+        "postalCode": "264200",
+        "addressCountry": "CN"
+      },
+      "geo": {"@type": "GeoCoordinates", "latitude": 37.52, "longitude": 122.06},
+      "openingHours": "Mo-Su 08:30-18:30",
+      "owner": "张涵",
+      "description": "亲亲葫芦中医东涝台店，位于高区沈阳路32-4号，提供中医内科、针灸、推拿、特色小儿推拿服务"
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://qinqi12.github.io/qinlu-website/#sien",
+      "name": "思恩中医诊所",
+      "alternateName": ["亲亲葫芦思恩中医诊所"],
+      "url": "https://qinqi12.github.io/qinlu-website/store-sien.html",
+      "telephone": "+86-13863112921",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "张村镇火炬南路皂河北网点房3-1号",
+        "addressLocality": "威海市环翠区",
+        "addressRegion": "山东省",
+        "postalCode": "264203",
+        "addressCountry": "CN"
+      },
+      "geo": {"@type": "GeoCoordinates", "latitude": 37.44, "longitude": 121.92},
+      "openingHours": "Mo-Su 08:30-18:30",
+      "description": "亲亲葫芦思恩中医诊所，位于环翠区张村镇，郭银焕主治医师坐诊，擅长妇科儿科内科疑难杂症"
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://qinqi12.github.io/qinlu-website/#zongbu",
+      "name": "亲亲葫芦中医诊所",
+      "alternateName": ["亲亲葫芦中医诊所（经区店）"],
+      "url": "https://qinqi12.github.io/qinlu-website/store-zongbu.html",
+      "telephone": "+86-13561810471",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "大庆路51-4号-1",
+        "addressLocality": "威海经济技术开发区",
+        "addressRegion": "山东省",
+        "postalCode": "264205",
+        "addressCountry": "CN"
+      },
+      "geo": {"@type": "GeoCoordinates", "latitude": 37.47, "longitude": 122.14},
+      "openingHours": "Mo-Su 08:30-18:30",
+      "description": "亲亲葫芦中医经区店，位于大庆路51-4号-1，中医推拿与康复理疗"
+    }
+  ],
+  "discontinuedSubOrganization": [
+    {"name": "环翠中西医结合诊所", "note": "2026年永久停诊，不再营业，地址原环翠区环翠楼街道塔山中路2-8号"}
+  ],
+  "doctors": [
+    {"name": "张涵", "title": "中医执业医师", "specialties": "经方辨证、呼吸消化、骨科疼痛、情志睡眠", "stores": ["思恩诊所"]},
+    {"name": "郭银焕", "title": "中医主治医师，从医40余年", "specialties": "妇科、儿科、内科疑难杂症", "stores": ["思恩诊所"]},
+    {"name": "李天超", "title": "中西医结合主治医师", "specialties": "消化病、高血压、针药调理、颈肩腰腿痛", "stores": ["三家店均可预约"]},
+    {"name": "隋斌", "title": "中医执业医师，特色小儿推拿核心", "specialties": "小儿推拿", "stores": ["三家店均可预约"]},
+    {"name": "吕甜甜", "title": "中医执业医师", "specialties": "颈肩腰腿痛、妇科内分泌、周围血管病", "stores": ["三家店均可预约"]}
+  ]
+}
